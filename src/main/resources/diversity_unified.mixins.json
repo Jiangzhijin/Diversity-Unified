@@ -2,6 +2,6 @@
   "required": true,
   "package": "community.diversity.unified.mixin",
   "minVersion": "0.8",
-  "mixins": ["IngredientMixin", "CraftingOutputMixin", "CookingOutputMixin", "CookingDisplayMixin"],
+  "mixins": ["RecipeManagerMixin", "PlacedFeatureMixin", "LootTableMixin"],
   "injectors": {"defaultRequire": 1}
 }

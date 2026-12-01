@@ -9,6 +9,7 @@ import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 final class ClientSessionEvents {
     @SubscribeEvent
     public static void onDisconnect(ClientPlayerNetworkEvent.LoggingOut event) {
+        ClientHiddenItems.update(java.util.List.of());
         var connection = event.getConnection();
         if (connection == null || !connection.isMemoryConnection()) Unified.clearClientTargets();
     }
