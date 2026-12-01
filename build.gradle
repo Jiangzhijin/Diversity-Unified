@@ -1,0 +1,19 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+group = 'community.diversity'
+version = '0.2.0'
+base { archivesName = 'diversity-unified' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+neoForge {
+    version = '26.3.0.103'
+    runs {
+        server {
+            server()
+            gameDirectory.set(project.file(providers.systemProperty('unified.smoke.dir').getOrElse('run/server')))
+            programArgument '--nogui'
+        }
+    }
+    mods { diversity_unified { sourceSet(sourceSets.main) } }
+}
