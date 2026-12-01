@@ -3,7 +3,7 @@ loaderVersion="[1,)"
 license="All Rights Reserved"
 [[mods]]
 modId="diversity_unified"
-version="0.2.0"
+version="1.0.0-dev"
 displayName="diversity Unified"
 authors="zetao"
 description="Consolidate equivalent resources in Minecraft 26.3."

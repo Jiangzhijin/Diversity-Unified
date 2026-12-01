@@ -2,8 +2,23 @@ plugins {
     id 'java-library'
     id 'net.neoforged.moddev' version '2.0.148'
 }
+repositories {
+    maven {
+        url = 'https://maven.blamejared.com'
+        content { includeGroup 'mezz.jei' }
+    }
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+}
+dependencies {
+    compileOnly 'maven.modrinth:nfn13YXA:ksJMlXAk'
+    compileOnly 'maven.modrinth:pf-emi:88eQm3EQ'
+    compileOnly 'mezz.jei:jei-26.3-common-api:31.17.0.95'
+}
 group = 'community.diversity'
-version = '0.2.0'
+version = '1.0.0-dev'
 base { archivesName = 'diversity-unified' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 neoForge {
